@@ -13,8 +13,8 @@
 <link rel="stylesheet" href="backup.css">
 <link rel="modulepreload" href="js/three.core.min.js">
 <link rel="modulepreload" href="js/three.module.min.js">
-<script type="module" src="js/main.js"></script>
-</head>
+<script type="module" src="portfolio.js"></script>
+<link rel="stylesheet" href="profile.css"></head>
 <body>
 <div id="world" aria-hidden="true">
   <div id="backup"></div>
@@ -24,7 +24,7 @@
 <a class="gp-brand" href="#intro" aria-label="徐芊妍作品集首页"><span class="wordmark" aria-hidden="true"></span></a>
 <nav class="gp-header-nav" aria-label="主导航">
 <a href="#intro">个人介绍</a><a href="#experience">履历</a><a href="#online">作品</a><a href="#marketing">日常</a><a class="gp-contact" href="#contact">联系我</a>
-</nav>
+<button class="locale" type="button" aria-label="Switch to English">EN</button></nav>
 </header>
 <nav class="rail" data-section-name="side-nav" aria-label="作品集目录" inert>
 <a href="#intro" class="gp-wordmark">徐芊妍<small>作品集</small></a>
@@ -43,24 +43,36 @@
 <p class="gp-practice">用户洞察<span></span>内容创意<span></span>项目策划<span></span>AI应用</p>
 </div>
 <a class="gp-scroll-link" href="#sidekick"><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="12" y="7" width="12" height="22" rx="6" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M18 12v4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/></svg>向下探索</a>
-<div class="gp-hero-facts"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 8c0 5-7 10-7 10S3 13 3 8a7 7 0 0 1 14 0Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="8" r="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>北京<span></span>辽宁大学 · 2028届硕士</div>
+<div class="gp-hero-facts"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 8c0 5-7 10-7 10S3 13 3 8a7 7 0 0 1 14 0Z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="10" cy="8" r="2.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>北京<span></span>2028届硕士</div>
 </div>
 </section>
 <section id="sidekick" class="gp-chapter gp-chapter-about">
 <div class="gp-chapter-inner">
 <div class="gp-scene-intro"><p class="gp-kicker">个人介绍</p><h2 class="gp-scene-title">关于我</h2><p class="gp-scene-copy">从品牌传播到用户研究，从营销创意到AI工作流。<br>我习惯从真实问题出发，理解需求、拆解问题，再寻找更有效的解决方案。</p></div>
 <article class="gp-glass gp-about-grid" id="experience">
-  <div class="gp-profile"><p class="gp-kicker">个人介绍</p><h2>你好，我是徐芊妍。</h2>
-  <p class="gp-lead">善于从用户和业务视角发现问题，用创意与结构化思考寻找解决方案，并推动想法落地。</p>
-  <p>在快手电商市场中心参与双十一、双十二营销项目，接触用户内容传播、商品筛选、达人协作和线下活动。从用户参与机制到传播效果复盘，逐步建立对用户需求、内容生态和业务目标的理解。</p>
-  <p>在兴趣岛参与旅游产品研究，通过竞品分析、用户需求整理和产品定位，寻找产品体验与用户决策之间的连接。本科会计学、硕士文化创意产业管理的学习背景，也让我习惯从逻辑和数据出发理解业务问题。</p>
-  <p>持续探索AI在实际工作中的应用，通过AI Skill、结构化指令和工作流设计，将重复性任务转化为可复用的解决方案。我对AI产品的兴趣，不仅在于技术本身，更在于如何让技术真正解决用户问题。</p>
-  <div class="gp-project-actions"><a href="#contact">联系索取简历</a></div></div>
-  <div class="gp-resume"><p class="gp-kicker">实习履历</p>
-    <div class="gp-resume-row"><time>2026.09 — 2026.12</time><h3>快手 · 电商市场中心</h3><p>品牌传播组 · 市场营销</p><p>参与双十一、双十二营销项目，负责达人内容协作、商品筛选、传播物料和线下活动推进，积累用户参与、内容传播及跨团队项目执行经验。</p></div>
-    <div class="gp-resume-row"><time>2026.06 — 2026.08</time><h3>兴趣岛</h3><p>营销内容策划</p><p>开展旅游产品与竞品研究，整理用户需求、产品差异和体验痛点，为产品定位、行程优化及销售沟通提供分析支持。</p></div>
-    <div class="gp-resume-row"><time>2026.04 — 2026.06</time><h3>阿斯诺国际创新英文机构</h3><p>影像运营兼活动策划</p><p>负责线下活动记录与用户反馈整理，收集60多组家庭的体验反馈，跟进用户需求并协助优化活动与沟通内容。</p></div>
-  </div>
+
+<div class="bio">
+<p class="gp-kicker">个人介绍</p>
+<h2>你好，我是徐芊妍。</h2>
+<div class="claim">善于发现问题，也擅长把想法变成行动。</div>
+<p>具备市场营销、用户研究与AI应用实践经验，习惯从用户和业务视角出发，通过结构化思考寻找解决方案。</p>
+<div class="strengths">
+<div><b>01</b><h3>用户洞察与分析</h3><p>需求理解 · 数据分析 · 问题识别</p></div>
+<div><b>02</b><h3>创意策划与执行</h3><p>内容创意 · 项目策划 · 跨团队协作</p></div>
+<div><b>03</b><h3>AI应用与工作流探索</h3><p>大模型应用 · Skill设计 · 流程优化</p></div>
+</div>
+<div class="degree"><p class="gp-kicker">教育背景</p><h3>辽宁大学 · 文化创意产业管理硕士</h3><p>会计学本科</p></div>
+<a class="request" href="#contact">联系索取简历</a>
+</div>
+<div class="jobs"><p class="gp-kicker">实习履历</p>
+<div class="job"><time>2026.09 — 2026.12</time><h3>快手 · 电商市场中心</h3><p>品牌传播组 · 市场营销</p>
+<ul><li>协作达人、审核脚本并回收传播数据，双十一晒单计划累计收到 <strong>4,556</strong> 条用户投稿。</li>
+<li>从 <strong>3,371</strong> 款候选商品中筛选 <strong>9</strong> 款爆品，匹配 9 位达人。</li>
+<li>参与黑色羽绒服专项及线下互动策划，触达 <strong>500+</strong> 人，<strong>100+</strong> 人参与。</li></ul></div>
+<div class="job"><time>2026.06 — 2026.08</time><h3>兴趣岛</h3><p>营销内容策划</p>
+<ul><li>对比 4 条线路、7 家竞品的价格、玩法与服务，开展徽州目的地调研。</li><li>整理用户问答及销售沟通素材，提出 <strong>3</strong> 条产品优化建议。</li></ul></div>
+<div class="job"><time>2026.04 — 2026.06</time><h3>阿斯诺国际创新英文机构</h3><p>影像运营 · 活动策划</p>
+<ul><li>记录线下活动、整理影像，收集 <strong>60+</strong> 组家庭的反馈。</li><li>跟进课程需求，协助优化活动与家校沟通。</li></ul></div></div>
 </article></div></section>
 <div id="projects"></div>
 <section class="gp-chapter gp-chapter-beyond" id="marketing">
@@ -90,3 +102,4 @@
 </div></div></section>
 </main>
 </body></html>
+

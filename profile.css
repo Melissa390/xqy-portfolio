@@ -1,0 +1,41 @@
+#experience{grid-template-columns:minmax(0,54fr) minmax(0,46fr);gap:clamp(32px,4vw,72px);padding:clamp(30px,3.6vw,68px);line-height:1.65}
+#experience .gp-kicker{font-size:13px;letter-spacing:.14em;margin:0 0 19px;color:#e1e6f4}
+#experience h2{font-size:clamp(27px,2.85vw,52px);line-height:1.22;margin:0 0 16px;letter-spacing:-.04em}
+#experience .claim{font-size:clamp(17px,1.34vw,25px);line-height:1.5;font-weight:500;margin-bottom:12px}
+#experience p,#experience ul{font-size:clamp(14px,1vw,17px);line-height:1.7;margin:0;color:#cbd4e5}
+#experience h3{font-size:clamp(17px,1.2vw,22px);line-height:1.4;margin:0 0 4px;font-weight:600}
+.strengths{display:grid;gap:22px;margin:30px 0}
+.strengths>div{display:grid;grid-template-columns:38px 1fr}
+.strengths b{grid-row:span 2;color:#daff64;font:500 15px/1.7 monospace}
+.degree,.job{border-top:1px solid #ffffff35;padding-top:18px}
+#experience .degree .gp-kicker{margin-bottom:10px}
+.job+.job{margin-top:20px}
+.job time{display:block;color:#bdc8e0;font-size:13px;font-variant-numeric:tabular-nums;margin-bottom:5px}
+#experience .job ul{padding-left:1.18em;margin-top:8px}
+.job li::marker{color:#a7b6d2}
+.job strong{color:white;font-weight:650;font-size:1.06em}
+#experience .request{display:inline-block;margin-top:18px;font-size:14px;border-bottom:1px solid #ffffff80}
+.gp-header-nav .locale{color:#deff78;font-size:13px;min-width:42px;padding:8px 10px;cursor:pointer;white-space:nowrap;border-radius:30px}
+.locale:hover{background:#ffffff24}
+html[lang=en] .gp-pass-copy h1{font-size:clamp(46px,5.9vw,110px);letter-spacing:-.055em}
+html[lang=en] .gp-pass-copy .gp-practice{letter-spacing:0;font-size:clamp(12px,1vw,16px);white-space:normal}
+html[lang=en] .gp-scene-title{font-size:clamp(40px,5.3vw,90px);line-height:1.06;white-space:normal}
+html[lang=en] .gp-wordmark{font-size:clamp(23px,2.4vw,40px)}
+html[lang=en] .gp-project h2,html[lang=en] .gp-contact-panel h2,html[lang=en] .life h2{font-size:clamp(26px,3vw,52px);line-height:1.14}
+html[lang=en] .gp-kicker{letter-spacing:.07em;white-space:normal}
+html[lang=en] .gp-contact-panel h2 span,html[lang=en] .life h2 span{white-space:normal}
+@media(max-width:1000px){#experience{grid-template-columns:1fr;gap:36px}}
+@media(max-width:600px){
+html[data-portfolio-native] .gp-header{left:10px;right:10px;gap:4px}
+html[data-portfolio-native] .gp-header-nav a{padding-inline:clamp(4px,1.65vw,10px);font-size:12px}
+html[data-portfolio-native] .gp-header-nav a:nth-child(4){display:inline-flex}
+.gp-header-nav .locale{font-size:12px;min-width:30px;padding:8px 6px}
+#experience{padding:24px 20px}
+.strengths>div{grid-template-columns:31px 1fr}
+html[lang=en] .gp-pass-copy h1{font-size:min(11vw,6.6svh)}
+html[lang=en] .gp-pass-copy .gp-practice{font-size:11px;letter-spacing:0}
+html[lang=en] .gp-pass-copy .gp-practice span{margin-inline:4px}
+html[lang=en] .gp-header-nav a{padding-inline:5px;font-size:11px}
+html[data-portfolio-native] .wordmark{width:56px}
+}
+@media(max-width:375px){html[data-portfolio-native] .gp-header-nav a:nth-child(4){display:none}html[data-portfolio-native] .gp-header-nav a{padding-inline:4px}}

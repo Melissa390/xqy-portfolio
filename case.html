@@ -1,16 +1,16 @@
 <!doctype html><html lang="zh-CN" data-portfolio-native><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>作品详情 · 徐芊妍</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="native.css"><link rel="stylesheet" href="style.css">
-</head>
+<link rel="stylesheet" href="profile.css"></head>
 <body class="reader">
 <header class="gp-header"><a href="./" class="gp-brand" aria-label="作品集首页"><span class="wordmark"></span></a>
-<nav class="gp-header-nav"><a id="back" href="./#online">返回作品集</a><a id="source" target="_blank" rel="noopener">原文件</a></nav></header>
+<nav class="gp-header-nav"><a id="back" href="./#online">返回作品集</a><a id="source" target="_blank" rel="noopener">原文件</a><button class="locale" type="button" aria-label="Switch to English">EN</button></nav></header>
 <main id="detail"></main>
 <script type="module">
-import {work} from './js/projects.js';
+import {work,english,translate,setup} from './language.js'; setup();
 const p=work.find(v=>v.key===new URL(location.href).searchParams.get('project'))||work[0], next=work[work.indexOf(p)+1];
 const nextUrl=next?'case.html?project='+next.key:'./#marketing';
-document.title=p.title+' · 徐芊妍';
+document.title=p.title+(english?' · Qianyan Xu':' · 徐芊妍');
 document.body.dataset.page=p.key;
 document.querySelector('#back').href='./#'+p.key+'-case';
 document.querySelector('#source').href='assets/'+p.source;
@@ -22,8 +22,10 @@ document.querySelector('#detail').innerHTML=`
 <div class="sheet-tools"><h2>项目原稿</h2><button id="zoom" aria-pressed="false">放大查看</button></div>
 <div class="artwork" tabindex="0"><img src="assets/${p.image}" width="${p.aspect[0]}" height="${p.aspect[1]}" alt="${p.title}完整作品长图"></div></article>
 <footer><a href="./#${p.key}-case">返回作品集</a><a href="${nextUrl}">下一篇 · ${next?.company || '工作之外'}</a></footer>`;
+translate();
 document.querySelector('#zoom').onclick=function(){
   const big=document.querySelector('.artwork').classList.toggle('enlarged');
-  this.textContent=big?'适应宽度':'放大查看';this.setAttribute('aria-pressed',big);
+  this.textContent=english?(big?'Fit to width':'Zoom in'):(big?'适应宽度':'放大查看');this.setAttribute('aria-pressed',big);
 };
 </script></body></html>
+
