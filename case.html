@@ -14,6 +14,7 @@ document.title=p.title+' · 徐芊妍';
 document.body.dataset.page=p.key;
 document.querySelector('#back').href='./#'+p.key+'-case';
 document.querySelector('#source').href='assets/'+p.source;
+if(p.key==='research') document.querySelector('#source').textContent='作品长图';
 document.querySelector('#detail').innerHTML=`
 <article><p class="gp-kicker">${p.company}　 /　 ${p.detailCategory || p.category}</p><h1>${p.title}</h1>
 <p class="intro-text">${p.detailSummary}</p>
